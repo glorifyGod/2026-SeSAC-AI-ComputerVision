@@ -172,7 +172,7 @@ git push
 > 교육 시작 전 나의 개발 경험과 학습 목표를 작성합니다.
 1. master python
 2. master git & git hub 
-3. CV master  CV
+3. master  CV
 
 
 ### During
