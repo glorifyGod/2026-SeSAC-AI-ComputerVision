@@ -173,7 +173,7 @@ git push
 1. master python
 2. master git & git hub 
 3. CV master  CV
-
+4. comprehend all
 
 ### During
 
